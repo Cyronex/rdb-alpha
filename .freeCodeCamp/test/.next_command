@@ -1,0 +1,3 @@
+\l
+echo hello Postgre
+psql --username=freecodecamp --dbname=postgres
